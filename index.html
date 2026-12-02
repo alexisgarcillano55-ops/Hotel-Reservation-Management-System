@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Haven Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-card">
+
+    <div class="logo">
+      <b>Grand Haven</b>
+      <span>Hotel Reservation System</span>
+    </div>
+
+    <!-- Login / Sign Up tabs -->
+    <div class="tabs">
+      <button class="tab" id="tabLogin" aria-selected="true">Login</button>
+      <button class="tab" id="tabSignup" aria-selected="false">Sign Up</button>
+    </div>
+
+    <!-- dito lalabas ang error message -->
+    <div id="msg" class="msg"></div>
+    <!-- LOGIN -->
+    <form id="loginForm">
+      <label>Email
+        <input id="loginEmail" type="email" placeholder="you@example.com">
+      </label>
+
+      <label>Password
+        <input id="loginPassword" type="password" placeholder="Your password">
+      </label>
+
+      <button class="btn" type="submit">Login</button>
+
+      <p class="hint">Admin: admin@hotel.com / admin123</p>
+    </form>
+
+    <!-- SIGN UP -->
+    <form id="signupForm" class="hidden">
+      <label>Full name
+        <input id="signName" type="text" placeholder="Juan Dela Cruz">
+      </label>
+
+      <label>Email
+        <input id="signEmail" type="email" placeholder="you@example.com">
+      </label>
+
+      <label>Password
+        <input id="signPass" type="password" placeholder="Your password">
+      </label>
+
+      <label>Confirm password
+        <input id="signConfirm" type="password" placeholder="Type it again">
+      </label>
+
+      <button class="btn" type="submit">Create account</button>
+    </form>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

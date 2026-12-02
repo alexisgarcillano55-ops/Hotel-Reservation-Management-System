@@ -1,0 +1,355 @@
+
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+.hidden {
+    display: none !important;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* =================================
+   2. ADMIN HEADER
+================================= */
+
+header {
+    background: #203e63;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 18px;
+    color: #d5e1f0;
+}
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+nav {
+    background: #203e63;
+    padding: 15px 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav button,
+.sidebar button {
+    background: transparent;
+    color: white;
+    padding: 13px 20px;
+    font-size: 16px;
+}
+
+nav button:hover,
+nav button.active,
+.sidebar button.active {
+    background: #34577e;
+    border-radius: 8px;
+}
+
+#logoutBtn {
+    background: #b83232;
+    color: white;
+}
+
+/* =================================
+   4. MAIN CONTENT
+================================= */
+
+main {
+    padding: 25px;
+}
+
+.page {
+    background: transparent;
+    width: 100%;
+}
+
+.page-header {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.page-header h2 {
+    font-size: 25px;
+}
+
+.page-header p {
+    color: #666;
+}
+
+/* =================================
+   5. DASHBOARD CARDS
+================================= */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.dashboard-card h3 {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #203e63;
+}
+
+/* =================================
+   6. CONTENT BOX
+================================= */
+
+.content-box,
+.table-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+/* =================================
+   7. TABLE DESIGN
+================================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #edf2f8;
+    color: #203e63;
+    font-weight: bold;
+    text-align: left;
+    padding: 16px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+tr:hover {
+    background: #f8faff;
+}
+
+/* Payment table */
+
+#paymentList {
+    min-width: 850px;
+}
+
+#paymentList td {
+    padding: 18px;
+}
+
+/* =================================
+   8. ACTION BUTTONS
+================================= */
+
+button[onclick*="Confirmed"],
+button[onclick*="'Paid'"] {
+    background: #238b57;
+    color: white;
+    margin: 3px;
+}
+
+button[onclick*="Cancelled"],
+button[onclick*="Rejected"] {
+    background: #b83232;
+    color: white;
+    margin: 3px;
+}
+
+button[onclick*="deleteRoom"] {
+    background: #b83232;
+    color: white;
+}
+
+/* =================================
+   9. INPUTS
+================================= */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin: 8px 0 15px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #34577e;
+    border-color: #34577e;
+}
+
+/* =================================
+   10. ADD BUTTON
+================================= */
+
+#addRoomBtn,
+.add-btn {
+    background: #203e63;
+    color: white;
+    margin-bottom: 18px;
+}
+
+/* =================================
+   11. TABLET
+================================= */
+
+@media (max-width: 900px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 18px;
+    }
+
+    header {
+        padding: 25px;
+    }
+}
+
+/* =================================
+   12. MOBILE
+================================= */
+
+@media (max-width: 600px) {
+    header {
+        padding: 25px 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 15px;
+    }
+
+    nav button {
+        width: 100%;
+        font-size: 14px;
+        padding: 13px 8px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .dashboard-card {
+        padding: 18px 13px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 13px;
+    }
+
+    .dashboard-card p {
+        font-size: 23px;
+    }
+
+    .page-header {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .page-header h2 {
+        font-size: 22px;
+    }
+
+    .content-box,
+    .table-box {
+        padding: 15px;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    #paymentList {
+        min-width: 850px;
+    }
+
+    td,
+    th {
+        padding: 13px;
+    }
+}

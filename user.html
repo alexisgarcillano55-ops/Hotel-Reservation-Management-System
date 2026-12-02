@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Haven Hotel - Customer</title>
+  <link rel="stylesheet" href="user.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <h2>Grand Haven</h2>
+    <p>Customer Panel</p>
+
+    <button class="active" data-page="dashboard">
+      Dashboard
+    </button>
+
+    <button data-page="rooms">
+      Book a Room
+    </button>
+
+    <button data-page="reservations">
+      My Reservations
+    </button>
+
+    <button data-page="payments">
+      Payments
+    </button>
+
+    <button data-page="profile">
+      My Profile
+    </button>
+
+    <button id="logoutBtn">
+      Logout
+    </button>
+
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="page">
+
+      <h1>Dashboard</h1>
+
+      <h3>
+        Welcome, <span id="welcomeName">Customer</span>!
+      </h3>
+
+      <p>Welcome to Grand Haven Hotel.</p>
+
+      <div class="dashboard-cards">
+
+        <div class="card">
+          <h3>Available Rooms</h3>
+          <h2 id="availableRooms">0</h2>
+        </div>
+
+        <div class="card">
+          <h3>My Reservations</h3>
+          <h2 id="myReservations">0</h2>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- BOOK A ROOM -->
+    <section id="rooms" class="page hidden">
+
+      <h1>Book a Room</h1>
+      <p>Choose your preferred room.</p>
+
+      <div id="roomList">
+        <!-- Rooms displayed by JavaScript -->
+      </div>
+
+    </section>
+
+    <!-- MY RESERVATIONS -->
+    <section id="reservations" class="page hidden">
+
+      <h1>My Reservations</h1>
+      <p>View your booking information.</p>
+
+      <div class="table-container">
+
+        <table>
+          <thead>
+            <tr>
+              <th>Room</th>
+              <th>Check In</th>
+              <th>Check Out</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody id="reservationList">
+            <!-- Reservations displayed by JavaScript -->
+          </tbody>
+        </table>
+
+      </div>
+
+    </section>
+
+    <!-- PAYMENTS -->
+    <section id="payments" class="page hidden">
+
+      <h1>Payments</h1>
+      <p>Manage your hotel payments.</p>
+
+      <!-- PAYMENT FORM -->
+      <div class="payment-card">
+
+        <h2>Make a Payment</h2>
+
+        <p>Demo payment only. No real money involved.</p>
+
+        <label for="paymentReservation">
+          Select Reservation
+        </label>
+
+        <select id="paymentReservation">
+          <option value="">Select reservation</option>
+        </select>
+
+        <label for="paymentMethod">
+          Payment Method
+        </label>
+
+        <select id="paymentMethod">
+          <option value="GCash">GCash</option>
+          <option value="Maya">Maya</option>
+          <option value="Cash">Cash upon arrival</option>
+        </select>
+
+        <button type="button" id="submitPayment">
+          Submit Payment
+        </button>
+
+        <p id="paymentMessage"></p>
+
+      </div>
+
+      <!-- PAYMENT HISTORY -->
+      <h2>Payment History</h2>
+
+      <div class="table-container">
+
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Reservation</th>
+              <th>Amount</th>
+              <th>Method</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody id="paymentList">
+            <!-- Payment history displayed by JavaScript -->
+          </tbody>
+        </table>
+
+      </div>
+
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="page hidden">
+
+      <h1>My Profile</h1>
+
+      <div class="profile-card">
+
+        <p>
+          <strong>Name:</strong>
+          <span id="profileName"></span>
+        </p>
+
+        <p>
+          <strong>Email:</strong>
+          <span id="profileEmail"></span>
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="user.js"></script>
+
+</body>
+</html>

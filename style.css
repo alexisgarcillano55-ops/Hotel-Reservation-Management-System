@@ -1,0 +1,95 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+  margin: 0;
+  padding: 20px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Login box */
+.auth-card {
+  max-width: 350px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border: 1px solid #cccccc;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo b {
+  display: block;
+  font-size: 24px;
+}
+
+/* Login and Sign Up tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  background: white;
+  font-size: 16px;
+}
+
+.tab[aria-selected="true"] {
+  background: #1f3a5f;
+  color: white;
+}
+
+/* Forms */
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #1f3a5f;
+  color: white;
+  border: none;
+  font-size: 16px;
+}
+
+/* Error message */
+.msg {
+  display: none;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.msg.error {
+  display: block;
+  background: #ffdddd;
+  color: #aa0000;
+}
+
+/* Hint */
+.hint {
+  text-align: center;
+  font-size: 13px;
+  color: #666666;
+}

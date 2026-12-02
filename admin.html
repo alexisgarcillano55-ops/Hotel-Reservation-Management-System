@@ -1,0 +1,212 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Haven Hotel - Admin</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Grand Haven Hotel</h1>
+        <p>Admin Management System</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <button class="active" data-page="dashboard">Dashboard</button>
+        <button data-page="rooms">Rooms</button>
+        <button data-page="reservations">Reservations</button>
+        <button data-page="customers">Customers</button>
+        <button data-page="payments">Payments</button>
+        <button id="logoutBtn" onclick="logout()">Logout</button>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page">
+
+            <div class="page-header">
+                <div>
+                    <h2 id="pageTitle">Dashboard</h2>
+                    <p>Welcome to your admin dashboard.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h3>Total Rooms</h3>
+                    <p id="totalRooms">0</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Available Rooms</h3>
+                    <p id="availableRooms">0</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Total Reservations</h3>
+                    <p id="totalReservations">0</p>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Total Customers</h3>
+                    <p id="totalCustomers">0</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ROOMS -->
+        <section id="rooms" class="page hidden">
+
+            <div class="page-header">
+                <div>
+                    <h2>Room Management</h2>
+                    <p>Manage your hotel rooms.</p>
+                </div>
+            </div>
+
+            <div class="table-box">
+
+                <button class="add-btn" onclick="addRoom()">
+                    + Add Room
+                </button>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Room Number</th>
+                                <th>Room Type</th>
+                                <th>Price</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="roomList"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESERVATIONS -->
+        <section id="reservations" class="page hidden">
+
+            <div class="page-header">
+                <div>
+                    <h2>Reservations</h2>
+                    <p>Manage customer reservations.</p>
+                </div>
+            </div>
+
+            <div class="table-box">
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Room</th>
+                                <th>Check In</th>
+                                <th>Check Out</th>
+                                <th>Status / Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="reservationList"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CUSTOMERS -->
+        <section id="customers" class="page hidden">
+
+            <div class="page-header">
+                <div>
+                    <h2>Customers</h2>
+                    <p>Registered hotel customers.</p>
+                </div>
+            </div>
+
+            <div class="table-box">
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer Name</th>
+                                <th>Email Address</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="customerList"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAYMENTS -->
+        <section id="payments" class="page hidden">
+
+            <div class="page-header">
+                <div>
+                    <h2>Payment Management</h2>
+                    <p>View and manage customer payments.</p>
+                </div>
+            </div>
+
+            <div class="table-box">
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Reservation</th>
+                                <th>Amount</th>
+                                <th>Method</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="paymentList"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="admin.js"></script>
+
+</body>
+</html>
